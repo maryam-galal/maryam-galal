@@ -41,7 +41,7 @@ I enjoy working across the complete data lifecycle—from collecting and transfo
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Technical Skills
 
 ### Programming & Query Languages
 - Python
@@ -105,28 +105,6 @@ I enjoy working across the complete data lifecycle—from collecting and transfo
 - Git
 - Linux
 
-### Data Analytics & BI
-- Pandas
-- NumPy
-- Power BI
-- DAX
-- Power Query
-- Excel
-- Exploratory Data Analysis
-- Statistical Analysis
-- Data Visualization
-
-### Machine Learning & AI
-- Scikit-learn
-- TensorFlow / Keras
-- XGBoost
-- NLP
-- Deep Learning
-- Feature Engineering
-- MLflow
-- Hugging Face
-- Sentence Transformers
-
 ### Generative AI & LLM Engineering
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
@@ -141,6 +119,17 @@ I enjoy working across the complete data lifecycle—from collecting and transfo
 - Groq API
 - Ollama
 
+### Machine Learning & AI
+- Scikit-learn
+- TensorFlow / Keras
+- XGBoost
+- NLP
+- Deep Learning
+- Feature Engineering
+- MLflow
+- Hugging Face
+- Sentence Transformers
+
 ### Backend & Application Development
 - FastAPI
 - REST APIs
@@ -149,9 +138,20 @@ I enjoy working across the complete data lifecycle—from collecting and transfo
 - Next.js
 - React
 
+### Data Analytics & Business Intelligence
+- Pandas
+- NumPy
+- Power BI
+- DAX
+- Power Query
+- Excel
+- Exploratory Data Analysis
+- Statistical Analysis
+- Data Visualization
+
 ---
 
-# 🚀 Projects
+# 🚀 Featured Projects
 
 ## 1. 🇪🇬 Egypt News Radar — Egyptian News Intelligence & RAG Platform
 
@@ -219,27 +219,7 @@ SQL Server • T-SQL • SSIS • SQL Server Agent • Power BI • ETL • Meda
 
 ---
 
-## 4. ☁️ CloudCart — AWS Cloud-Native E-Commerce Platform
-
-Developed and deployed a cloud-based e-commerce backend using FastAPI and AWS infrastructure.
-
-### Key Highlights
-- Built REST APIs for authentication, products, carts, and orders.
-- Deployed the application using AWS EC2.
-- Integrated Amazon RDS (MySQL) for database management.
-- Configured VPC networking, public and private subnets, and security groups.
-- Used IAM roles and Systems Manager Parameter Store for secure configuration.
-- Worked with CloudFormation, EC2 Launch Templates, and Auto Scaling.
-- Configured an Application Load Balancer and S3 integration.
-
-### Tools
-Python • FastAPI • MySQL • AWS EC2 • RDS • VPC • IAM • S3 • CloudFormation • ALB • Auto Scaling
-
-🔗 [GitHub Repository](https://github.com/maryam-galal/CloudCart-AWS-Cloud-Native-E-Commerce-Platform)
-
----
-
-## 5. 📊 Sales Analytics Lakehouse — Databricks
+## 4. 📊 Sales Analytics Lakehouse — Databricks
 
 Built a data engineering pipeline using Apache Spark and Delta Lake to transform sales data into analytical datasets.
 
@@ -258,7 +238,7 @@ Python • Apache Spark • PySpark • Databricks • Delta Lake • SQL • Po
 
 ---
 
-## 6. 🏢 Cloud Data Warehouse for Workforce Analytics
+## 5. 🏢 Cloud Data Warehouse for Workforce Analytics
 
 Designed a cloud-based PostgreSQL data warehouse for workforce analytics using dimensional modeling.
 
@@ -276,7 +256,7 @@ PostgreSQL • SQL • PL/pgSQL • Neon • Dimensional Modeling • Star Schem
 
 ---
 
-## 7. 🤖 Constella — AI-Powered Project Management Platform
+## 6. 🤖 Constella — AI-Powered Project Management Platform
 
 An AI-powered workforce planning and project management platform developed as my graduation project.
 
@@ -296,7 +276,7 @@ Python • FastAPI • PostgreSQL • SQLAlchemy • LangGraph • LangChain •
 
 ---
 
-## 8. 📈 Sales Forecasting and Optimization
+## 7. 📈 Sales Forecasting and Optimization
 
 Built an end-to-end data processing and forecasting workflow using historical sales data.
 
@@ -316,7 +296,7 @@ Python • Pandas • Scikit-learn • TensorFlow • XGBoost • Prophet • Po
 
 ---
 
-## 9. 🌍 Kiva Loans — Business Intelligence
+## 8. 🌍 Kiva Loans — Business Intelligence
 
 Analyzed global micro-loan data to identify borrower behavior, regional lending patterns, and funding trends.
 
@@ -334,7 +314,7 @@ Python • Pandas • NumPy • Power BI • Jupyter Notebook
 
 ---
 
-## 10. 🎬 Movies Data Analysis
+## 9. 🎬 Movies Data Analysis
 
 Performed exploratory data analysis on movie datasets to identify trends in ratings, genres, and revenue.
 
@@ -348,6 +328,26 @@ Performed exploratory data analysis on movie datasets to identify trends in rati
 Python • Pandas • NumPy • Power BI
 
 🔗 [GitHub Repository](https://github.com/maryam-galal/Movies-Analysis)
+
+---
+
+## 10. ☁️ CloudCart — AWS Cloud-Native E-Commerce Platform
+
+Developed and deployed a cloud-based e-commerce backend using FastAPI and AWS infrastructure.
+
+### Key Highlights
+- Built REST APIs for authentication, products, carts, and orders.
+- Deployed the application using AWS EC2.
+- Integrated Amazon RDS (MySQL) for database management.
+- Configured VPC networking, public and private subnets, and security groups.
+- Used IAM roles and Systems Manager Parameter Store for secure configuration.
+- Worked with CloudFormation, EC2 Launch Templates, and Auto Scaling.
+- Configured an Application Load Balancer and S3 integration.
+
+### Tools
+Python • FastAPI • MySQL • AWS EC2 • RDS • VPC • IAM • S3 • CloudFormation • ALB • Auto Scaling
+
+🔗 [GitHub Repository](https://github.com/maryam-galal/CloudCart-AWS-Cloud-Native-E-Commerce-Platform)
 
 ---
 
@@ -378,17 +378,17 @@ Python • Pandas • NumPy • Power BI
 - Built and evaluated an image classification model using TensorFlow/Keras.
 - Applied preprocessing, data augmentation, and model evaluation techniques.
 
-### Data Analysis Lead
-**Potentia — FCIS ASU** | October 2024 – October 2025
-
-- Led data analysis initiatives and mentored students.
-- Worked with SQL, Python, data visualization, dashboards, and reporting.
-
 ### Data Science & AI Intern
 **DEPI — MCIT** | October 2024 – May 2025
 
 - Developed data analysis and machine learning workflows using Python, SQL, Scikit-learn, and MLflow.
 - Worked on data preprocessing, analysis, and machine learning project tasks.
+
+### Data Analysis Lead
+**Potentia — FCIS ASU** | October 2024 – October 2025
+
+- Led data analysis initiatives and mentored students.
+- Worked with SQL, Python, data visualization, dashboards, and reporting.
 
 ---
 
@@ -417,12 +417,12 @@ Python • Pandas • NumPy • Power BI
 # 🎯 Areas of Interest
 
 - Data Engineering
-- AI Engineering
 - Big Data Engineering
 - Cloud Data Engineering
 - Data Warehousing
 - Distributed Data Processing
 - ETL / ELT Development
+- AI Engineering
 - Generative AI & LLM Applications
 - Retrieval-Augmented Generation (RAG)
 - AI Agents & Multi-Agent Systems
