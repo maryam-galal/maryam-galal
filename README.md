@@ -1,6 +1,6 @@
 # Maryam Galal
 
-### Junior Data Engineer | Big Data | Cloud Data Engineering
+### Aspiring Data Engineer & AI Engineer | Big Data | Generative AI | Cloud Computing
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=database&logoColor=white)
@@ -11,30 +11,37 @@
 ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
 
 ## About Me
 
-I'm a **Computer and Information Sciences graduate from Ain Shams University**, with a GPA of **3.75/4.00 (Graduated with Honors)** and a strong interest in **Data Engineering and Cloud Computing**.
+I'm a **Computer and Information Sciences graduate from Ain Shams University**, with a GPA of **3.75/4.00 (Graduated with Honors)**.
 
-My focus is on designing and building data pipelines, ETL/ELT workflows, analytical data warehouses, and distributed data processing solutions using **Python, SQL, Apache Spark, PySpark, Kafka, Hadoop, PostgreSQL, and SQL Server**.
+I'm interested in both **Data Engineering and AI Engineering**, focusing on building reliable data systems, scalable data pipelines, and intelligent applications powered by machine learning and generative AI.
 
-Through hands-on projects, internships, and technical training, I've worked on:
+My technical interests include Python, SQL, Apache Spark, Kafka, Hadoop, PostgreSQL, AWS, machine learning, LLMs, RAG systems, and AI agents.
+
+Through academic projects, internships, and technical training, I've gained hands-on experience in:
 
 - Batch and streaming data pipelines.
 - ETL/ELT development and data integration.
 - Data warehousing and dimensional modeling.
 - Distributed processing using Spark and Hadoop.
-- Incremental data loading and data quality checks.
 - Cloud infrastructure and AWS services.
-- Data analytics and business intelligence.
+- Data analytics, business intelligence, and forecasting.
+- Machine learning and deep learning applications.
+- Generative AI, LLM-powered applications, and RAG systems.
+- AI agents and multi-agent workflows.
+- Backend development and REST API integration.
 
-I enjoy working across the data lifecycle, from raw data ingestion and transformation to analytical data models and business insights.
+I enjoy working across the complete data lifecycle—from collecting and transforming raw data to building analytical solutions and AI-powered applications.
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
 ### Programming & Query Languages
 - Python
@@ -120,20 +127,57 @@ I enjoy working across the data lifecycle, from raw data ingestion and transform
 - Hugging Face
 - Sentence Transformers
 
-### Application & AI Development
-- FastAPI
-- SQLAlchemy
+### Generative AI & LLM Engineering
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Multi-Agent Systems
 - LangChain
 - LangGraph
-- RAG
 - ChromaDB
+- Embeddings & Vector Search
+- Hybrid Retrieval
+- Prompt Engineering
+- OpenAI API
+- Groq API
+- Ollama
+
+### Backend & Application Development
+- FastAPI
+- REST APIs
+- SQLAlchemy
 - Streamlit
+- Next.js
+- React
 
 ---
 
-# 🚀 Featured Projects
+# 🚀 Projects
 
-## 1. 📦 RetailPulse — End-to-End Big Data Retail Pipeline
+## 1. 🇪🇬 Egypt News Radar — Egyptian News Intelligence & RAG Platform
+
+An end-to-end Egyptian news intelligence platform that collects, processes, analyzes, and organizes news from multiple sources, providing structured insights through an interactive dashboard and an Arabic AI-powered assistant.
+
+### Key Highlights
+- Contributed to a multi-source news collection system covering Egyptian news publishers, public Telegram channels, and YouTube videos.
+- Worked on automated ingestion and ETL workflows for collecting and processing news content.
+- Implemented data cleaning, normalization, transformation, and duplicate handling.
+- Worked with PostgreSQL for structured storage, database design, indexing, and data management.
+- Contributed to LLM-powered news analysis and structured information extraction.
+- Worked on an Arabic RAG system using multilingual embeddings and hybrid lexical/vector retrieval.
+- Contributed to evidence assessment and citation validation to improve answer grounding and reliability.
+- Integrated RAG functionality with a FastAPI backend.
+- Worked with YouTube transcript collection and transcript-based evidence retrieval.
+- Supported an interactive news intelligence dashboard with geographic insights, events, alerts, and story tracking.
+- Used Apache Airflow for automated pipeline orchestration.
+
+### Tools
+Python • SQL • PostgreSQL • Apache Airflow • FastAPI • RAG • LLMs • Ollama • Qwen 2.5 • Multilingual Embeddings • Hybrid Retrieval • YouTube Data Collection
+
+🔗 [GitHub Repository](https://github.com/maryam-galal/Egypt-News-Intelligent-RAG-System)
+
+---
+
+## 2. 📦 RetailPulse — End-to-End Big Data Retail Pipeline
 
 Built a distributed retail data engineering pipeline as part of my Big Data Engineering training.
 
@@ -154,7 +198,7 @@ Python • SQL • AWS EC2 • PostgreSQL • Sqoop • Flume • Kafka • Apac
 
 ---
 
-## 2. 🏪 TechMart — SQL Server Data Warehouse & SSIS ETL
+## 3. 🏪 TechMart — SQL Server Data Warehouse & SSIS ETL
 
 Built an end-to-end data warehouse and ETL solution using SQL Server and SSIS, integrating data from multiple branch databases.
 
@@ -175,7 +219,7 @@ SQL Server • T-SQL • SSIS • SQL Server Agent • Power BI • ETL • Meda
 
 ---
 
-## 3. ☁️ CloudCart — AWS Cloud-Native E-Commerce Platform
+## 4. ☁️ CloudCart — AWS Cloud-Native E-Commerce Platform
 
 Developed and deployed a cloud-based e-commerce backend using FastAPI and AWS infrastructure.
 
@@ -195,7 +239,7 @@ Python • FastAPI • MySQL • AWS EC2 • RDS • VPC • IAM • S3 • Clou
 
 ---
 
-## 4. 📊 Sales Analytics Lakehouse — Databricks
+## 5. 📊 Sales Analytics Lakehouse — Databricks
 
 Built a data engineering pipeline using Apache Spark and Delta Lake to transform sales data into analytical datasets.
 
@@ -214,7 +258,7 @@ Python • Apache Spark • PySpark • Databricks • Delta Lake • SQL • Po
 
 ---
 
-## 5. 🏢 Cloud Data Warehouse for Workforce Analytics
+## 6. 🏢 Cloud Data Warehouse for Workforce Analytics
 
 Designed a cloud-based PostgreSQL data warehouse for workforce analytics using dimensional modeling.
 
@@ -232,7 +276,7 @@ PostgreSQL • SQL • PL/pgSQL • Neon • Dimensional Modeling • Star Schem
 
 ---
 
-## 6. 🤖 Constella — AI-Powered Project Management Platform
+## 7. 🤖 Constella — AI-Powered Project Management Platform
 
 An AI-powered workforce planning and project management platform developed as my graduation project.
 
@@ -252,7 +296,7 @@ Python • FastAPI • PostgreSQL • SQLAlchemy • LangGraph • LangChain •
 
 ---
 
-## 7. 📈 Sales Forecasting and Optimization
+## 8. 📈 Sales Forecasting and Optimization
 
 Built an end-to-end data processing and forecasting workflow using historical sales data.
 
@@ -272,7 +316,7 @@ Python • Pandas • Scikit-learn • TensorFlow • XGBoost • Prophet • Po
 
 ---
 
-## 8. 🌍 Kiva Loans — Business Intelligence
+## 9. 🌍 Kiva Loans — Business Intelligence
 
 Analyzed global micro-loan data to identify borrower behavior, regional lending patterns, and funding trends.
 
@@ -290,7 +334,7 @@ Python • Pandas • NumPy • Power BI • Jupyter Notebook
 
 ---
 
-## 9. 🎬 Movies Data Analysis
+## 10. 🎬 Movies Data Analysis
 
 Performed exploratory data analysis on movie datasets to identify trends in ratings, genres, and revenue.
 
@@ -309,12 +353,24 @@ Python • Pandas • NumPy • Power BI
 
 # 💼 Experience & Training
 
+### Data & AI Intern
+**Alkan CIT** | November 2026 – December 2026
+
+- Contributed to the development of an Egyptian news intelligence platform combining data engineering and AI-powered retrieval.
+- Worked on multi-source news ingestion, ETL, data cleaning, normalization, and transformation.
+- Contributed to PostgreSQL data storage, database design, indexing, validation, and duplicate handling.
+- Worked on FastAPI integration and RAG functionality for Arabic news retrieval.
+- Gained hands-on experience with multilingual embeddings, hybrid retrieval, transcript evidence, and source-grounded responses.
+
+**Project:** Egypt News Radar — Egyptian News Intelligence & RAG Platform
+
 ### Big Data Engineering & Cloud Computing Trainee
 **National Telecommunication Institute (NTI)** | July 2026 – October 2026
 
 - Completed a 294-hour technical program covering Big Data Engineering, Cloud Computing, Machine Learning, and Data Analysis.
 - Developed batch and streaming data pipelines using Python, SQL, Spark, Hadoop, Kafka, and related technologies.
 - Gained hands-on experience with AWS cloud infrastructure and services.
+- Worked on an end-to-end retail data engineering capstone project.
 
 ### AI & Deep Learning Intern
 **Information Technology Institute (ITI)** | August 2025 – September 2025
@@ -332,7 +388,7 @@ Python • Pandas • NumPy • Power BI
 **DEPI — MCIT** | October 2024 – May 2025
 
 - Developed data analysis and machine learning workflows using Python, SQL, Scikit-learn, and MLflow.
-- Coordinated project tasks across analysis and machine learning components.
+- Worked on data preprocessing, analysis, and machine learning project tasks.
 
 ---
 
@@ -361,14 +417,17 @@ Python • Pandas • NumPy • Power BI
 # 🎯 Areas of Interest
 
 - Data Engineering
+- AI Engineering
 - Big Data Engineering
 - Cloud Data Engineering
 - Data Warehousing
 - Distributed Data Processing
 - ETL / ELT Development
-- Data Analytics
-- Business Intelligence
-- Machine Learning & AI
+- Generative AI & LLM Applications
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Multi-Agent Systems
+- Machine Learning & Deep Learning
+- Data Analytics & Business Intelligence
 
 ---
 
@@ -379,8 +438,4 @@ Python • Pandas • NumPy • Power BI
 - **Email:** maryamgalal80@gmail.com
 - **Location:** Cairo, Egypt
 
----
-
-⭐ Thanks for visiting my profile!
-
-I'm always interested in learning, building practical data engineering solutions, and exploring technologies that turn raw data into meaningful insights.
+I'm always interested in learning, collaborating, and building practical solutions across data engineering and AI—from reliable data infrastructure to intelligent applications.
